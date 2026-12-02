@@ -7,16 +7,25 @@ Este archivo proporciona orientación a Claude Code (claude.ai/code) cuando trab
 **Antes que nada, identifica en qué rol arrancas.** Este repositorio tiene dos narrativas independientes de "Conversación N", en ramas distintas, sobre temas que no tienen relación entre sí:
 
 - **pySigHor construyendo su propio port RUP/FastAPI+React** (rol nativo del repo): ramas `main`/`diseño-fastapi-react`. Sigue el protocolo de abajo tal cual, con `conversation-log.md` de la rama en la que estés.
-- **pySigHor oficiando de orquestador/revisor de los proyectos hermanos pyCelda y pySesion** (rol de "consultor"): **cambia primero a la rama `leConsultor`** (`git checkout leConsultor` -- parte de `main`, así que hereda los artículos completos de `extraDocs/`) antes de seguir. Ahí el historial real es `conversation-log-orquestacion.md`, no `conversation-log.md` (que en `leConsultor` sigue siendo el heredado de `main`, de la otra narrativa -- no lo confundas). Detalle completo del onboarding de ese rol en `~/misRepos/_ASIGNATURAS/mmasias_private/AGENTES/inputAgenteGestor.md`.
+- **pySigHor oficiando de orquestador/revisor de los proyectos hermanos pyCelda y pySesion** (rol de "consultor"): **cambia primero a la rama `leConsultor`** (`git checkout leConsultor` -- parte de `main`, así que hereda los artículos completos de `extraDocs/`) antes de seguir. En este rol no se trabaja pySigHor: se aplica a la construcción de pyCelda la experiencia de pySigHor y la acumulada en este repo (`extraDocs/` es la fuente de criterio). **No hay log de conversaciones vigente para este rol** (ver "Rol de orquestador: pizarra" abajo): `conversation-log-orquestacion.md` quedó congelado el 2026-12-02 como histórico (Conversaciones 50-77), y `conversation-log.md` en `leConsultor` es el heredado de `main`, de la otra narrativa -- no lo confundas ni lo actualices. Detalle completo del onboarding de ese rol en `~/misRepos/_ASIGNATURAS/mmasias_private/AGENTES/inputAgenteGestor.md`.
 
 Si no sabes cuál de los dos toca, pregúntale a Manuel antes de asumirlo -- son dos historias sin relación temática, mezclarlas fue precisamente el problema que motivó separar `leConsultor` el 2026-08-30.
 
-**SIEMPRE que inicies una nueva sesión de trabajo en este repositorio, DEBES leer los siguientes archivos para obtener el contexto completo (ajustando el nombre del log al de la rama en la que estés, según lo de arriba):**
+**SIEMPRE que inicies una nueva sesión de trabajo en este repositorio, DEBES leer los siguientes archivos para obtener el contexto completo:**
 
-1. **`conversation-log.md`** (o `conversation-log-orquestacion.md` en `leConsultor`) - Historial completo de conversaciones, decisiones tomadas, y estado actual del proyecto
+1. **`conversation-log.md`** (rol nativo, `main`/`diseño-fastapi-react`) - Historial completo de conversaciones, decisiones tomadas, y estado actual del proyecto. En el rol de orquestador se sustituye por la pizarra (sección siguiente).
 2. **`extraDocs/999-leyes-proyecto/`** - Reglas discretas y principios específicos que deben seguirse durante el desarrollo
 
 Estos archivos contienen la trazabilidad completa del proyecto RUP y las reglas establecidas, siendo esenciales para mantener continuidad y coherencia entre sesiones.
+
+## Rol de orquestador: pizarra (solo `leConsultor`)
+
+Desde el 2026-12-02 el rol de orquestador no lleva log en este repo. El estado y la historia viven en la pizarra del repo de pyCelda, junto al código, y el relevo entre sesiones en la memoria.
+
+- **Inicio de sesión**: leer la memoria (punto de reanudación de pyCelda), la hoja de ruta (discussion #823 de pyCelda) y `extraDocs/999-leyes-proyecto/`; contrastar con `gh` y `git` del repo orquestado antes de asumir nada.
+- **Durante**: encargos entre sesiones como issues con el prefijo de la sesión destinataria; tras cada despliegue, fila en la discussion del registro histórico de la semana (índice en #624) y marca en #823.
+- **Cierre de sesión**: actualizar el punto de reanudación en la memoria. No se crea "Conversación N" en ningún log, y el protocolo de gestión de contexto de abajo (basado en `conversation-log.md`) no aplica a este rol.
+- **Criterio de vuelta**: una lección madura de pyCelda que merezca quedar como criterio general va a un artículo nuevo en `extraDocs/`, no a un log.
 
 ## PROTOCOLO DE GESTIÓN DE CONTEXTO
 

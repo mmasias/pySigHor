@@ -1279,4 +1279,38 @@ Mid-turn, Manuel pidió reflexionar sobre un botón "Duplicar" junto a "Eliminar
 
 ---
 
-*Este registro se actualizará continuamente conforme avance el rol de orquestador.*
+## Conversación 77 (última): el registro del rol pasa a la pizarra de pyCelda
+**Fecha**: 2026-12-02
+**Participantes**: Manuel (Usuario), Claude Opus 5.5 (Asistente, sesión ClaudeF-pySigHor-SDF1 como orquestador/revisor)
+
+### Decisión
+
+Este fichero deja de mantenerse. Queda congelado como registro histórico del rol de orquestador hasta la Conversación 76 (2026-09-15); no se borra ni se reescribe.
+
+### Por qué
+
+- **El método maduró a un patrón pizarra en el propio repo de pyCelda.** Desde septiembre, el estado y la historia del trabajo viven donde los leen todos los agentes y Manuel, junto al código. Este fichero se quedó como una tercera copia: su último commit es del 2026-09-15 y lo posterior nunca llegó a él.
+- **La historia de pyCelda no es de pySigHor.** En este rol no se trabaja pySigHor: se aplica a la construcción de pyCelda la experiencia adquirida en pySigHor (RUP, leyes y artículos de `extraDocs/`) y la que se ha ido dejando en este repo. pySigHor es la fuente de criterio, no el objeto del trabajo.
+
+### Dónde vive ahora cada función de este registro
+
+| Función | Dónde |
+|---|---|
+| Crónica de lo hecho | Registro histórico semanal en las discussions de `mmasias/pyCelda`, con índice en la discussion #624 (cubre desde el 31 jul 2026, incluido el hueco que este fichero dejó desde el 15 sep) |
+| Qué falta y qué se decidió | Hoja de ruta, discussion #823 de pyCelda |
+| Despliegues | Bitácora, discussion #737, y los issues `[Claude-pyCelda-Prometeus]` |
+| Encargos entre sesiones | Issues con el prefijo de la sesión destinataria: encargo, debate y cierre en el mismo hilo |
+| Relevo entre sesiones | Memoria versionada del agente orquestador (punto de reanudación) |
+
+### Qué sigue aportando este repo al rol
+
+Los artículos y leyes de `extraDocs/` como fuente de criterio, que es la razón de que la rama `leConsultor` parta de `main`. Si una lección madura de pyCelda merece quedar como criterio general, el sitio natural es un artículo nuevo en `extraDocs/`, no una entrada en este fichero.
+
+### Cambios asociados
+
+- `CLAUDE.md` (en esta rama): el arranque y el cierre del rol de orquestador remiten a la pizarra y a la memoria, no a este fichero.
+- Onboarding del rol (`AGENTES/inputAgenteGestor.md`, repositorio privado): la referencia a este fichero pasa a histórica.
+
+---
+
+*Registro congelado el 2026-12-02. El seguimiento del rol de orquestador continúa en la pizarra de pyCelda (discussions #624, #823 y #737).*
