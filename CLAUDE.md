@@ -4,12 +4,14 @@ Este archivo proporciona orientación a Claude Code (claude.ai/code) cuando trab
 
 ## IMPORTANTE: Inicio de Sesión
 
-**Antes que nada, identifica en qué rol arrancas.** Este repositorio tiene dos narrativas independientes de "Conversación N", en ramas distintas, sobre temas que no tienen relación entre sí:
+**Rol vigente, hasta nuevo aviso de Manuel (decidido el 2026-12-02): consultor de pyCelda.** Toda sesión en este repositorio arranca en ese rol, en la rama `leConsultor`, sin preguntar. El rol nativo (port RUP/FastAPI+React) está en pausa: solo se retoma si Manuel lo pide expresamente.
 
-- **pySigHor construyendo su propio port RUP/FastAPI+React** (rol nativo del repo): ramas `main`/`diseño-fastapi-react`. Sigue el protocolo de abajo tal cual, con `conversation-log.md` de la rama en la que estés.
-- **pySigHor oficiando de orquestador/revisor de los proyectos hermanos pyCelda y pySesion** (rol de "consultor"): **cambia primero a la rama `leConsultor`** (`git checkout leConsultor` -- parte de `main`, así que hereda los artículos completos de `extraDocs/`) antes de seguir. En este rol no se trabaja pySigHor: se aplica a la construcción de pyCelda la experiencia de pySigHor y la acumulada en este repo (`extraDocs/` es la fuente de criterio). **No hay log de conversaciones vigente para este rol** (ver "Rol de orquestador: pizarra" abajo): `conversation-log-orquestacion.md` quedó congelado el 2026-12-02 como histórico (Conversaciones 50-77), y `conversation-log.md` en `leConsultor` es el heredado de `main`, de la otra narrativa -- no lo confundas ni lo actualices. Detalle completo del onboarding de ese rol en `~/misRepos/_ASIGNATURAS/mmasias_private/AGENTES/inputAgenteGestor.md`.
+Este repositorio tiene dos narrativas independientes de "Conversación N", en ramas distintas, sobre temas que no tienen relación entre sí:
 
-Si no sabes cuál de los dos toca, pregúntale a Manuel antes de asumirlo -- son dos historias sin relación temática, mezclarlas fue precisamente el problema que motivó separar `leConsultor` el 2026-08-30.
+- **pySigHor construyendo su propio port RUP/FastAPI+React** (rol nativo del repo, **en pausa**): ramas `main`/`diseño-fastapi-react`. Si Manuel lo retoma, se sigue el protocolo de abajo tal cual, con `conversation-log.md` de la rama en la que estés.
+- **pySigHor oficiando de orquestador/revisor de los proyectos hermanos pyCelda y pySesion** (rol de "consultor", **vigente**): **si no estás ya en `leConsultor`, cambia primero a esa rama** (`git checkout leConsultor` -- parte de `main`, así que hereda los artículos completos de `extraDocs/`) antes de seguir. En este rol no se trabaja pySigHor: se aplica a la construcción de pyCelda la experiencia de pySigHor y la acumulada en este repo (`extraDocs/` es la fuente de criterio). **No hay log de conversaciones vigente para este rol** (ver "Rol de orquestador: pizarra" abajo): `conversation-log-orquestacion.md` quedó congelado el 2026-12-02 como histórico (Conversaciones 50-77), y `conversation-log.md` en `leConsultor` es el heredado de `main`, de la otra narrativa -- no lo confundas ni lo actualices. Detalle completo del onboarding de ese rol en `~/misRepos/_ASIGNATURAS/mmasias_private/AGENTES/inputAgenteGestor.md`.
+
+No mezcles las dos historias: son temas sin relación, y mezclarlas fue precisamente el problema que motivó separar `leConsultor` el 2026-08-30. Si Manuel pide trabajo del rol nativo, confírmalo con él antes de cambiar de rama, porque contradice el rol vigente.
 
 **SIEMPRE que inicies una nueva sesión de trabajo en este repositorio, DEBES leer los siguientes archivos para obtener el contexto completo:**
 
